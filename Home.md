@@ -1,5 +1,9 @@
 ## Purpose:
 The purpose of this project is to create an autonomous boat that can navigate around Lake Monroe collecting water quality data.
+## Background
+[[Lake Monroe|https://bloomington.in.gov/locations/lake-monroe]] is the largest lake (reservoir) in Indiana, covering 10,750 acres.  The lake was built in 1965 by damming Salt Creek, and provides flood control and drinking water for the city of Bloomington, Indiana.
+While there was a [[watershed study|https://scholarworks.iu.edu/dspace/bitstream/2022/199/1/lakemonroe.pdf]] of the lake in the 1997, there is no public bathymetry data since the lake was filled, and little data on the water quality.
+
 The project is divided up into the following sub-projects.
 ## [[Boat | Boat]]
 * [[Hull | Boat_Hull]]
