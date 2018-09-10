@@ -19,3 +19,5 @@ The project is divided up into the following sub-projects.
 * [[Lake mapping with Ardupilot|https://discuss.ardupilot.org/t/mapping-a-lake-with-ardupilot/32401]]
 ## Organization
 This  project is under the direction of [[ Dr. Gregor von Laszewshy | https://www.sice.indiana.edu/all-people/profile.html?profile_id=469]]; School of Informatics, Computing and Engineering; Indiana University and in support of [[Friends of Lake Monroe|https://www.friendsoflakemonroe.org/]].
+
+## [[Project Plans|Project_Plans]]
