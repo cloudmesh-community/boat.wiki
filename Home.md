@@ -10,7 +10,8 @@ The project is divided up into the following sub-projects.
 * [[Power System | Power_System]] (motors and propulsion)
 * [[ Autonomous Control | Autonomous_Control]]
 ## Data
-* [[Data Monitoring | Data _ Monitoring]]
+* [[Sensors | Monitoring]]
+* [[Data Collection|Data_Collection]]
 * [[Data Analysis | Data_Analysis]]
 ## Resources and Similar Projects
 * [[INCATCH 2020|http://www.ceh.ac.uk/sites/default/files/20160216%20Geoff%20Brighty%20-%20INTCATCH.pdf]]
