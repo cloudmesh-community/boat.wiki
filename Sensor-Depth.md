@@ -12,7 +12,8 @@ NMEA has two standards, the older 0183 and the newer 2000.  The boating industry
 ## Hardware
 * [[Airmar DT800 NMEA 0183 Transducer|https://www.imarineusa.com/Airmar44-140-1-02.aspx]]
 * [[USB Adapter|https://www.amazon.com/JBtek-Converter-Adapter-ch340T-Supported/dp/B00NKAJGZM/ref=pd_sim_147_1?_encoding=UTF8&pd_rd_i=B00NKAJGZM&pd_rd_r=e6d9cbda-b495-11e8-97de-971d4c54e3db&pd_rd_w=XNGnx&pd_rd_wg=kIUVf&pf_rd_i=desktop-dp-sims&pf_rd_m=ATVPDKIKX0DER&pf_rd_p=18bb0b78-4200-49b9-ac91-f141d61a1780&pf_rd_r=6Z3T2FEGEWFEEJZRXAEN&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&psc=1&refRID=6Z3T2FEGEWFEEJZRXAEN]]
-
+## Software
+Sonar software follows the GPS software, the only difference is the serial port identifier and the NMEA sentence being parsed.
 
 ## Resources
 * [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National Marine Electronic Association)
