@@ -38,4 +38,4 @@ Sonar software follows the GPS software, the only difference is the serial port 
 
 ## Resources
 * [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National MarAine Electronic Association)
-* [[Open Chart Plotter Navigation|https://opencpn.org/]] This takes in GPS data and displayes it on open-source navigation charts.  Unfortunately the available charts are for major rivers or costal waters (not Lake Monroe).  I don't see any interface for sonar (it assumes the depth information is on the map).
+* [[Open Chart Plotter Navigation|https://opencpn.org/]] This takes in GPS data and displayes it on open-source navigation charts.  Unfortunately the available charts are for major rivers or costal waters (not Lake Monroe).  I don't see any interface for sonar (it assumes the depth information is on the map).  It does have interfaces for CAN bus, but I didn't see any NMEA 2000 translation.
