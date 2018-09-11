@@ -7,3 +7,4 @@ We are capturing the 'RMS' sentences, which have both timestamp, latitude and lo
 
 ## Resources
 * [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National Marine Electronic Association)
+* [[Article|http://esr.ibiblio.org/?p=801]] on GPS issues
