@@ -37,5 +37,5 @@ There is a good bit of CAN sniffing software, but it handles CAN data (which may
 Sonar software follows the GPS software, the only difference is the serial port identifier and the NMEA sentence being parsed.
 
 ## Resources
-* [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National Marine Electronic Association)
+* [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National MarAine Electronic Association)
 * [[Open Chart Plotter Navigation|https://opencpn.org/]] This takes in GPS data and displayes it on open-source navigation charts.  Unfortunately the available charts are for major rivers or costal waters (not Lake Monroe).  I don't see any interface for sonar (it assumes the depth information is on the map).
