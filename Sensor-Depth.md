@@ -9,11 +9,33 @@ A down-signal sonar projects a single beam straight down and gives a simple dept
 A lot of people on Lake Monroe have fish-finders that record depth.  [[Lowrance|https://www.lowrance.com/]] and [[Humminbird|https://www.humminbird.com/]] being the two main brands.  These however are not suitable for our needs as the transducers are designed to work with specific displays and often have low level electric pulse signals and proprietary data.  We need something that has an 'open' standard and communicates at a higher level.
 Sailboats and yacht have more complex needs; desiring to combine sonar, GPS, radar and engine data into a single console display and auto-pilots.  Equipment for these boats is designed to be integrated into a system composed of parts from potentially different vendors.  As such, it is usually built around NMEA networking standards.
 NMEA has two standards, the older 0183 and the newer 2000.  The boating industry is following the car, tractor and other vehicle direction of using a CAN network bus for sensors.  While this standard is better for sensor integration networks, it is a proprietary, binary standard; and actually harder to connect directly into a computer.  The older 0183 standard has an ASCII message and runs on a serial bus - something ideal for hooking into a Raspberry Pi.  Rather than an expensive 'bridge' module, the 0183 only requires a [[simple serial/USB connector|https://www.amazon.com/JBtek-Converter-Adapter-ch340T-Supported/dp/B00NKAJGZM/ref=pd_sim_147_1?_encoding=UTF8&pd_rd_i=B00NKAJGZM&pd_rd_r=e6d9cbda-b495-11e8-97de-971d4c54e3db&pd_rd_w=XNGnx&pd_rd_wg=kIUVf&pf_rd_i=desktop-dp-sims&pf_rd_m=ATVPDKIKX0DER&pf_rd_p=18bb0b78-4200-49b9-ac91-f141d61a1780&pf_rd_r=6Z3T2FEGEWFEEJZRXAEN&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&psc=1&refRID=6Z3T2FEGEWFEEJZRXAEN]]
+## NMEA 0183 Options
+The problem we are having with the Airmar DT800 NMEA 0183 transducer is finding a vendor that plays well with IU; it is not available on Amazon.  We may need to see if we can get a donation through FLM to get around this.  NMEA 0183 has some simple hardware and software solutions, and is preferable for these reasons.
+## NMEA 2000 Options
+NMEA 2000 sonar devices are readily available on Amazon, but getting them to speak to a Raspberry Pi (and Python) is the trick.  These devices work on a CAN bus.  Both NMEA and CAN are proprietary standards, a proprietary byte message and a proprietary physical network.
+In addition to the sonar unit, there is also the need for:
+* A stub of a CAN network to connect power to the sonar
+* A CAN to USB physical interface
+* Software to read the CAN messages, and pick out the NMEA messages.
+* Software to translate the NMEA DBT (Depth Below Transducer) DPT (DePTh) into meaningful information (ie, likely a NMEA 0138 message).
+
+## CAN USB interface
+Several options are available here from $25 cards (CANable) and Raspberry Pi shields (PiCAN2) to bridges running several hundred dollars.  These will  output CAN message to the USB serial.
+## Software
+There is a good bit of CAN sniffing software, but it handles CAN data (which may or may not be binary, depending on the sensor), but we need NMEA specific software.  canboat is the primary software (they reverse engineered many NMEA sentences), but it is command line driven PHP code, and appears to still be work in process (ie. the github has a PHP file that is an 'attempt' to talk to an Airmar sensor - last updated 3 years ago).  I don't know what it would take to get this up and running.  Many of these solutions are attempts by boaters to replace their sensor networks with an open-source interface; this may be a network solution, not a single sensor solution.
+
 ## Hardware
 * [[Airmar DT800 NMEA 0183 Transducer|https://www.imarineusa.com/Airmar44-140-1-02.aspx]]
 * [[USB Adapter|https://www.amazon.com/JBtek-Converter-Adapter-ch340T-Supported/dp/B00NKAJGZM/ref=pd_sim_147_1?_encoding=UTF8&pd_rd_i=B00NKAJGZM&pd_rd_r=e6d9cbda-b495-11e8-97de-971d4c54e3db&pd_rd_w=XNGnx&pd_rd_wg=kIUVf&pf_rd_i=desktop-dp-sims&pf_rd_m=ATVPDKIKX0DER&pf_rd_p=18bb0b78-4200-49b9-ac91-f141d61a1780&pf_rd_r=6Z3T2FEGEWFEEJZRXAEN&pf_rd_s=desktop-dp-sims&pf_rd_t=40701&psc=1&refRID=6Z3T2FEGEWFEEJZRXAEN]]
+* [[CAN-USB Adapter|https://www.tindie.com/products/protofusion/canable-usb-to-can-bus-adapter/]]
+* [[CANAble website|http://canable.io/]]
+* [[PICAN2|https://copperhilltech.com/pican-2-can-interface-for-raspberry-pi-2-3/]] Raspberry Pi shield for CAN
+* [[canboat NMEA 2000 software|https://github.com/canboat]] good software, but command line and not python.
+* [[Signal K|http://signalk.org]] open source software for boat data - but it wants to be a complete server package, not just a simple translator
+
 ## Software
 Sonar software follows the GPS software, the only difference is the serial port identifier and the NMEA sentence being parsed.
 
 ## Resources
 * [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National Marine Electronic Association)
+* [[Open Chart Plotter Navigation|https://opencpn.org/]] This takes in GPS data and displayes it on open-source navigation charts.  Unfortunately the available charts are for major rivers or costal waters (not Lake Monroe).  I don't see any interface for sonar (it assumes the depth information is on the map).
