@@ -17,6 +17,7 @@ The project is divided up into the following sub-projects.
 * [[INCATCH 2020|http://www.ceh.ac.uk/sites/default/files/20160216%20Geoff%20Brighty%20-%20INTCATCH.pdf]]
 * INCATCH [[website|http://intcatch.eu/]]
 * [[Lake mapping with Ardupilot|https://discuss.ardupilot.org/t/mapping-a-lake-with-ardupilot/32401]]
+* [[Chart Plotter and Navigation|https://opencpn.org/OpenCPN/info/manuals.html]] not directly related, but has info on open-source yacht electronics (sonar and GPS issues)
 ## Organization
 This  project is under the direction of [[ Dr. Gregor von Laszewshy | https://www.sice.indiana.edu/all-people/profile.html?profile_id=469]]; School of Informatics, Computing and Engineering; Indiana University and in support of [[Friends of Lake Monroe|https://www.friendsoflakemonroe.org/]].
 
