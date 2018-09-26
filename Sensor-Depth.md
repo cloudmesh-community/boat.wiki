@@ -1,4 +1,7 @@
 # Sonar
+
+We are going with the AirMar DT800 NMEA 0183 transducer.  Much of the documentation below was the justification for this choice.
+
 ## Types of Sonar
 * Simple down signal
 * Side scanning
@@ -38,8 +41,13 @@ There is a good bit of CAN sniffing software, but it handles CAN data (which may
 * [[canboat NMEA 2000 software|https://github.com/canboat]] good software, but command line and not python.
 * [[Signal K|http://signalk.org]] open source software for boat data - but it wants to be a complete server package, not just a simple translator
 
+## NMEA Sentences
+ * $SDDBT
+ * $SDDPT - depth
+ * $YXMTW - water temperature
+
 ## Software
-Sonar software follows the GPS software, the only difference is the serial port identifier and the NMEA sentence being parsed.
+Sonar software is similar, but different to the GPS.  While a lot of people program for a GPS, fewer people make use of sonar; as such the GPS software almost works for sonar, but normally fails to account for the unique sonar NMEA sentences.  For this reason a simpler, and more basic approach is being used.  The USB port is treated as a serial port and the data is directly read via the Python serial class.  Since this will be the only program accessing the sonar's USB, there will be no problems with needing to share the port.  Custom parsing of the sentences is then applied. Fortunately, these sentences do not have any complex translation (and needed with GPS latitude and longitude).
 
 ## Resources
 * [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National MarAine Electronic Association)
