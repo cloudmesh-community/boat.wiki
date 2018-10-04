@@ -41,6 +41,22 @@ There is a good bit of CAN sniffing software, but it handles CAN data (which may
 * [[canboat NMEA 2000 software|https://github.com/canboat]] good software, but command line and not python.
 * [[Signal K|http://signalk.org]] open source software for boat data - but it wants to be a complete server package, not just a simple translator
 
+## Wiring
+NMEA-0183: RS-232 or RS-422 or RS-485?
+This part is really easy. If you have a single transmit wire from your device (most likely labeled TX or NMEA OUT or something like that), then it uses the RS-232 protocol, and you need the respective converter. If your device has two wires coming out (typically labeled NMEA OUT+ and NMEA OUT- or TX+ or TX-), then you have RS-422. What about RS-485? For our purposes, it's the same thing as RS-422. The difference is that with 485, you can connect a bunch of different devices that can all talk to each other, which is cool and all, but not applicable for our NMEA device. For our purposes, treat RS-485 the same as RS-422, since the protocal is identical (just RS-485 can support a lot more devices than RS-422, like on the order of 80 or so more).
+The AirMar DT800 is a RS-422 (Two data wires) NMEA 0183 sensor.
+* Red wire - 12-24VDC power (+)
+* Black wire - Ground (-)
+* Blue wire - NMEA -
+* White wire - NMEA +
+
+Wire the red and black to a 12V power source
+Wire the blue to the + of the RS-422/USB converter (NOTE: you are swapping polarities: +  goes to -)
+Wire the white to the - of the RS-422/USB converter 
+
+Plug the converter into a USB port of the Raspberry.  Since you will have two USB devices, you need to check the name of the port where the sonar is located.  SerialTest.py will help with getting this information.
+
+
 ## NMEA Sentences
  * $SDDBT
  * $SDDPT - depth
