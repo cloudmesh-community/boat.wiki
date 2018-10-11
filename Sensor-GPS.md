@@ -9,9 +9,7 @@ Interestingly, while devices designed primarily to integrate with a network have
 We are capturing the 'RMS' sentences, which have both timestamp, latitude and longitude.  The GPS sends a message about once a second.
 
 ## Software
-The GPS is managed with two software packages:
-gpsd reads the USB serial and multiplexes it over a port.  This configuration is loaded in /home/pi/Scripts/Startup.sh
-gps3 is a python package that interacts with gpsd and knows how to parse the GPS NMEA sentences.  The program goes into a loop and passes values from the NMEA sentences to a callback function that manages the logging. 
+The GPS is managed with the serial library.  Since there is no need for multiplexing the signal, this is a simple and easy solution.  The GPS is called from a loop (in Monitor.py) and arriving sentences are parsed and asynchronously passed back via a callback function.  Timestamp, latitude and longitude are collected.
 
 ## Resources
 * [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National Marine Electronic Association)
