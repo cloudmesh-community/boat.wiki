@@ -54,8 +54,7 @@ Wire the red and black to a 12V power source
 Wire the blue to the + of the RS-422/USB converter (NOTE: you are swapping polarities: +  goes to -)
 Wire the white to the - of the RS-422/USB converter 
 
-Plug the converter into a USB port of the Raspberry.  Since you will have two USB devices, you need to check the name of the port where the sonar is located.  SerialTest.py will help with getting this information.
-
+Plug the converter into a USB port of the Raspberry.
 
 ## NMEA Sentences
  * $SDDBT
@@ -63,7 +62,8 @@ Plug the converter into a USB port of the Raspberry.  Since you will have two US
  * $YXMTW - water temperature
 
 ## Software
-Sonar software is similar, but different to the GPS.  While a lot of people program for a GPS, fewer people make use of sonar; as such the GPS software almost works for sonar, but normally fails to account for the unique sonar NMEA sentences.  For this reason a simpler, and more basic approach is being used.  The USB port is treated as a serial port and the data is directly read via the Python serial class.  Since this will be the only program accessing the sonar's USB, there will be no problems with needing to share the port.  Custom parsing of the sentences is then applied. Fortunately, these sentences do not have any complex translation (and needed with GPS latitude and longitude).
+Sonar software is similar, but different to the GPS.  While a lot of people program for a GPS, fewer people make use of sonar; as such the GPS software almost works for sonar, but normally fails to account for the unique sonar NMEA sentences.  For this reason a simpler, and more basic approach is being used.  For both sensors, the USB port is treated as a serial port and the data is directly read via the Python serial class.  Since this will be the only program accessing the sonar's USB, there will be no problems with needing to share the port.  Custom parsing of the sentences is then applied. Fortunately, these sentences do not have any complex translation.
+Since USB assignment may change, Monitor.py loops through the open ports checking for NMEA sentences (SDDPT and GPRMC), and based on this logic assigns the appropriate port to the appropriate sensor.
 
 ## Resources
 * [[NMEA|https://en.wikipedia.org/wiki/NMEA_0183]] (National MarAine Electronic Association)
