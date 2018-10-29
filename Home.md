@@ -13,6 +13,7 @@ The project is divided up into the following sub-projects.
 * [[Power System | Power_System]] (motors and propulsion)
 * [[ Autonomous Control | Autonomous_Control]]
 ## Data
+* [[Software | Software]]
 * [[Sensors | Monitoring]]
 * [[Data Collection|Data_Collection]]
 * [[Data Analysis | Data_Analysis]]
