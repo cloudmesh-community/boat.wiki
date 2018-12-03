@@ -22,7 +22,8 @@ The project is divided up into the following sub-projects.
 * INCATCH [[website|http://intcatch.eu/]]
 * [[Lake mapping with Ardupilot|https://discuss.ardupilot.org/t/mapping-a-lake-with-ardupilot/32401]]
 * [[Chart Plotter and Navigation|https://opencpn.org/OpenCPN/info/manuals.html]] not directly related, but has info on open-source yacht electronics (sonar and GPS issues)
-* [[Autonomous boats for sale|Boats_For_Sale]]
+### [[Autonomous boat projects (design)|Boat]] (technical considerations)
+### [[Commercial ASV|Boats_For_Sale]]
 ## Organization
 This  project is under the direction of [[ Dr. Gregor von Laszewshy | https://www.sice.indiana.edu/all-people/profile.html?profile_id=469]]; School of Informatics, Computing and Engineering; Indiana University and in support of [[Friends of Lake Monroe|https://www.friendsoflakemonroe.org/]].
 
