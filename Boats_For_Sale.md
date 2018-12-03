@@ -9,5 +9,6 @@
 * [[Edge Technology|https://www.edgetech.com/products/custom-engineered-products/unmanned-surface-vehicle-sonar-systems/]]
 * [[Clearpath Robotics|https://www.clearpathrobotics.com/heron-unmanned-surface-vessel/]] designed for open-source software
 * [[Marine Robotics|https://maritimerobotics.com/mariner-usv/otter/]]
+* [[Hydro Scientific|http://www.hydroscientificwest.com/yunzhou-mm70]]commercial, might be useful for design
 
 
