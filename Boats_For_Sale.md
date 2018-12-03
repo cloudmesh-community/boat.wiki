@@ -1,4 +1,5 @@
-## Autonomous Boats for Sale
+## Autonomous Boats for Sale - Commercial products
+* [[Clearpath Robotics|https://www.clearpathrobotics.com/heron-unmanned-surface-vessel/]] designed for open-source software
 * [[Ocean Alpha|http://www.oceanalpha.com/]] several models
 * [[Teledyne Marine|http://www.teledynemarine.com/Autonomous-Surface-Vehicles/]] several models
 * [[ASV|https://www.asvglobal.com/product/c-worker-5//]] from small to full scale vessels
@@ -7,8 +8,7 @@
 * [[SeaFloor Systems|https://seafloorsystems.com/products/product/echoboat-rcv-survey-boat/category_pathway-19]]
 * [[CEE USV|http://www.ceehydrosystems.com/products/unmanned-survey-vessels/cee-usv/]]
 * [[Edge Technology|https://www.edgetech.com/products/custom-engineered-products/unmanned-surface-vehicle-sonar-systems/]]
-* [[Clearpath Robotics|https://www.clearpathrobotics.com/heron-unmanned-surface-vessel/]] designed for open-source software
 * [[Marine Robotics|https://maritimerobotics.com/mariner-usv/otter/]]
-* [[Hydro Scientific|http://www.hydroscientificwest.com/yunzhou-mm70]]commercial, might be useful for design
+* [[Hydro Scientific|http://www.hydroscientificwest.com/yunzhou-mm70]] might be useful for design
 
 
