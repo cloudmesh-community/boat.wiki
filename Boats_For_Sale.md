@@ -10,5 +10,6 @@
 * [[Edge Technology|https://www.edgetech.com/products/custom-engineered-products/unmanned-surface-vehicle-sonar-systems/]]
 * [[Marine Robotics|https://maritimerobotics.com/mariner-usv/otter/]]
 * [[Hydro Scientific|http://www.hydroscientificwest.com/yunzhou-mm70]] might be useful for design
+* [[Drone Works La|http://www.droneworksla.com/home.html]] small company using ArduPilot
 
 
