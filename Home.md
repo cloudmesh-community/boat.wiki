@@ -25,6 +25,9 @@ The project is divided up into the following sub-projects.
 * INCATCH [[website|http://intcatch.eu/]]
 * [[Lake mapping with Ardupilot|https://discuss.ardupilot.org/t/mapping-a-lake-with-ardupilot/32401]]
 * [[Chart Plotter and Navigation|https://opencpn.org/OpenCPN/info/manuals.html]] not directly related, but has info on open-source yacht electronics (sonar and GPS issues)
+* [[NEON|https://www.neonscience.org/assignable-assets/request-mobile-deployment-platform-mdp]] National Ecological Observatory Network
+* [[GLEON|http://www.gleon.org/]] Global Lake Ecological Observatory Network
+* [[David White|https://www.murraystate.edu/qacd/cos/hbs/DSWhite/index.html]] Hancock Biological Station, Murray State University
 ### [[Autonomous boat projects|Boat]] (design and technical considerations)
 ### [[Commercial ASV|Boats_For_Sale]]
 ## Organization
