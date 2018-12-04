@@ -20,6 +20,7 @@ The project is divided up into the following sub-projects.
 * [[Sensors | Monitoring]]
 * [[Data Collection|Data_Collection]]
 * [[Data Analysis | Data_Analysis]]
+* [[Best Practices|Data_Best_Practices]]
 ## Resources and Similar Projects
 * [[INCATCH 2020|http://www.ceh.ac.uk/sites/default/files/20160216%20Geoff%20Brighty%20-%20INTCATCH.pdf]]
 * INCATCH [[website|http://intcatch.eu/]]
