@@ -12,6 +12,7 @@ The project is divided up into the following sub-projects.
 * [[Hull | Boat_Hull]]
 * [[Power System | Power_System]] (motors and propulsion)
 * [[ Autonomous Control | Autonomous_Control]]
+* Sensor Package (see Data Collection below)
 ## Data
 ### [[Existing Data Sources|Existing_Data_Sources]]
 ### Data Collection
