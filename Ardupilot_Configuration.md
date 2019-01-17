@@ -7,9 +7,9 @@ Arduplane is highly configurable through an extensive list of parameters.  The f
 
 ## Custom Configuration
 * Motors have been set up for differential thrust
-** SERVO1_FUNCTION = 73 (Throttle Left)
-** SERVO2_FUNCTION = 74 (Throttle Right)
-** SERVO3_FUNCTION = 70 (Throttle)
+  * SERVO1_FUNCTION = 73 (Throttle Left)
+  * SERVO2_FUNCTION = 74 (Throttle Right)
+  * SERVO3_FUNCTION = 70 (Throttle)
 
 ## Arming Checks
 Arming is the supplying of power to the motor system.  When the Raspberry Pi is first powered up, the software, sensors and radios are started; but for safety, the propellers cannot move.  Normally there are a number of features that must be operating within parameters before the motors can be powered up:
