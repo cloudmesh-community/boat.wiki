@@ -4,6 +4,7 @@
 Navio2 is a hardware shield that attaches to a Raspberry Pi.  It provides the sensors (gyroscope, GPS, barometer), radio interfaces and servo interfaces needed to build an autonomous device.
 ## Software
 * [[ArduPilot|http://ardupilot.org/]]
+* [[Ardupilot settings|Ardupilot_Configuration]]
 
 Ardupilot is the software that runs on the Raspberry Pi, taking information from the sensors and controlling the motors and servos.  Ardupilot comes in three 'flavors':
 * Arduplane - for fixed wing aircraft
