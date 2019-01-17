@@ -1,11 +1,11 @@
 # Modification to the Arduplane Parameters
 Arduplane is highly configurable through an extensive list of parameters.  The following are the changes that were made to customize the software for our needs.
 
-# Normal calibrations
+## Normal calibrations
 * It is assumed that normal setup has been done for the compass
 * SiK Radio has been configured
 
-# Custom Configuration
+## Custom Configuration
 * Motors have been set up for differential thrust
 ** SERVO1_FUNCTION = 73 (Throttle Left)
 ** SERVO2_FUNCTION = 74 (Throttle Right)
