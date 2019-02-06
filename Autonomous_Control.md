@@ -11,8 +11,18 @@ Ardupilot is the software that runs on the Raspberry Pi, taking information from
 * Arducopter - for helicopters and quad-copters (drones)
 * Ardurover - for land vehicles
 
+If you can use the stock version, and possibly not the latest version; the Emlid image is the easiest way to go.
+* [[Image|https://docs.emlid.com/navio2/common/ardupilot/configuring-raspberry-pi/]]
+* [[Setup|https://docs.emlid.com/navio2/common/ardupilot/installation-and-running/]]
+
+At this time a needed Rover feature is only available in beta, so a binary has been downloaded over an older stock version:
+* [[Binary Install|https://docs.emlid.com/navio2/common/ardupilot/installation-and-running/#launching-a-custom-ardupilot-binary]]
+
+At this time (2/2019) I am shifting from working with Arduplane to Rover.  Hopefully the [[3.5 version|https://discuss.ardupilot.org/t/differential-thrust/31033/4]] has non-reversing motors for the Rover, which will meet our needs and avoid the complexities of plane logic.
+
+
 We have chosen to go with Arduplane, since it allows for differential thrust (directional control via changing the speed of different motors).  This power architecture was chosen before the software, and drove the software decision.  The difficulty of this decision is that Arduplane makes numerous assumptions (ie: a plane cannot safely stop moving while flying at altitude) that are not valid for a boat.  This requires a significant amount of parameter changes to override 'failsafe' features so the autopilot continues to function for our conditions.
-Ardurover already has a 'boat' mode, but Ardurover assumes features of a car: primarily reversible motors (which we do not have) and the use of 'skid steer'.  This would be a simpler software option, but require a major change to the current hardware (ie, trolling motors a bigger boat).
+Ardurover already has a 'boat' mode, but Ardurover assumes features of a car: primarily reversible motors (which we do not have) and the use of 'skid steer'.  This would be a simpler software option, but require a major change to the current hardware (ie, [[trolling motors|http://ardupilot.org/rover/docs/trolling-motor.html]] a bigger boat).
  
 * [[Mission Planner|http://ardupilot.org/planner/index.html]] Ground Station
 
