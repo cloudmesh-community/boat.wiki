@@ -4,7 +4,8 @@
 Navio2 is a hardware shield that attaches to a Raspberry Pi.  It provides the sensors (gyroscope, GPS, barometer), radio interfaces and servo interfaces needed to build an autonomous device.
 ## Software
 * [[ArduPilot|http://ardupilot.org/]]
-* [[Ardupilot settings|Ardupilot_Configuration]]
+* [[Ardupilot Plane Settings|Ardupilot_Configuration]]
+* [[Ardupilot Rover Settings|Ardupilot_Rover_Configuration]]
 
 Ardupilot is the software that runs on the Raspberry Pi, taking information from the sensors and controlling the motors and servos.  Ardupilot comes in three 'flavors':
 * Arduplane - for fixed wing aircraft
@@ -18,7 +19,9 @@ If you can use the stock version, and possibly not the latest version; the Emlid
 At this time a needed Rover feature is only available in beta, so a binary has been downloaded over an older stock version:
 * [[Binary Install|https://docs.emlid.com/navio2/common/ardupilot/installation-and-running/#launching-a-custom-ardupilot-binary]]
 
-At this time (2/2019) I am shifting from working with Arduplane to Rover.  Hopefully the [[3.5 version|https://discuss.ardupilot.org/t/differential-thrust/31033/4]] has non-reversing motors for the Rover, which will meet our needs and avoid the complexities of plane logic.
+At this time (2/2019) I am shifting from working with Arduplane to Rover.  Hopefully the [[3.5 version|https://discuss.ardupilot.org/t/differential-thrust/31033/4]] has non-reversing motors for the Rover, which will meet our needs and avoid the complexities of plane logic.  The binary install has been used.
+
+Make sure to enable the [[SiK radio|SiK_Radio_Config]] correctly.
 
 
 We have chosen to go with Arduplane, since it allows for differential thrust (directional control via changing the speed of different motors).  This power architecture was chosen before the software, and drove the software decision.  The difficulty of this decision is that Arduplane makes numerous assumptions (ie: a plane cannot safely stop moving while flying at altitude) that are not valid for a boat.  This requires a significant amount of parameter changes to override 'failsafe' features so the autopilot continues to function for our conditions.
