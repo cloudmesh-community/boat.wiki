@@ -10,4 +10,4 @@
  - First open-water test
 
 [[2019/12/11 | log-20191211]]
-- Debug problem with motors cutting out, affecting steering
+- Debug problem with motors cutting out, affecting steering 2020/1/17 - Resolved
