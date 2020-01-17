@@ -4,6 +4,7 @@
 Navio2 is a hardware shield that attaches to a Raspberry Pi.  It provides the sensors (gyroscope, GPS, barometer), radio interfaces and servo interfaces needed to build an autonomous device.
 
 ## Current Software Status
+1/17/2020 Upgraded to Ardurover 4.0 (latest binary version)
 Ardupilot (Emlid image 2019-02-27)
 Note: the 3.5 custom binary was tried, and while it was nice to have the rudder Arming, there appears to be a bug that shuts off the status OLED; hence the downgrade to 3.4.2
 
