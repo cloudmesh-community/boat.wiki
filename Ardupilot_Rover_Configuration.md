@@ -43,3 +43,5 @@ SERVO3_MIN,1100
 SERVO3_REVERSED,0
 SERVO3_TRIM,1100
 
+RC5_OPTION = 41 - This allows the "Gear" switch to ARM or DISARM the motors.  Low (0) is Armed, High (1) is Disarmed.
+
