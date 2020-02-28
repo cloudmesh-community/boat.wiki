@@ -7,6 +7,8 @@ While there was a [[watershed study|https://scholarworks.iu.edu/dspace/bitstream
 ## [[Log | Log]]
 ## [[Gallery | Gallery]]
 
+## [[Running|Run]] the Boat
+
 The project is divided up into the following sub-projects.
 ## [[Boat | Boat]]
 * [[Hull | Boat_Hull]]
