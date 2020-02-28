@@ -31,7 +31,7 @@ At this time (5/2019) I am shifting from working with Arduplane to Rover.  Hopef
 
 Make sure to enable the [[SiK radio|SiK_Radio_Config]] correctly.
 
-We have chosen to go with Arduplane, since it allows for differential thrust (directional control via changing the speed of different motors).  This power architecture was chosen before the software, and drove the software decision.  The difficulty of this decision is that Arduplane makes numerous assumptions (ie: a plane cannot safely stop moving while flying at altitude) that are not valid for a boat.  This requires a significant amount of parameter changes to override 'failsafe' features so the autopilot continues to function for our conditions.
+
 Ardurover already has a 'boat' mode, but Ardurover assumes features of a car: primarily reversible motors (which we do not have) and the use of 'skid steer'.  This would be a simpler software option, but require a major change to the current hardware (ie, [[trolling motors|http://ardupilot.org/rover/docs/trolling-motor.html]] a bigger boat).
 
 ## Ground Station
